@@ -1,0 +1,16 @@
+{
+  "name": "b-run-calculators",
+  "version": "1.0.0",
+  "description": "Running and strength calculators from the B-RUN app: training paces and race predictions (Daniels & Gilbert VDOT), heart rate zones, one-rep max with RPE table. Zero dependencies, TypeScript.",
+  "type": "module",
+  "exports": "./src/index.ts",
+  "files": ["src"],
+  "scripts": {
+    "test": "node test/calculators.test.mjs"
+  },
+  "keywords": ["running", "pace", "vdot", "race-predictor", "heart-rate-zones", "1rm", "one-rep-max", "rpe", "fitness"],
+  "homepage": "https://b-run.app/kalkulatory",
+  "repository": { "type": "git", "url": "https://github.com/bartoszbinczycki20-max/b-run-calculators.git" },
+  "license": "MIT",
+  "engines": { "node": ">=23.6" }
+}
